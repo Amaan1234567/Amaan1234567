@@ -23,6 +23,7 @@ cccccccc;.:odl:.;cccccccccccccc:,.
                                          Top Languages: Python, Rust, C++, Java, Lua
                                          Updated: pending first workflow run
                                          # <!-- STATS:END -->
+```
 
 ### Projects
 
