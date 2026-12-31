@@ -26,7 +26,7 @@ cccccccc;.:odl:.;cccccccccccccc:,.
 
 ~ ❯ ls -la ~/projects/
 drwxr-xr-x  mydotfiles/          # Fedora + Hyprland rice (Lua + fabric-bar Wayland shell)
-drwxr-xr-x  rust-file-indexer/   # Multi-threaded filesystem indexer & fuzzy search (Rust)
+drwxr-xr-x  phylendexer/   # Multi-threaded filesystem indexer & fuzzy search (Rust)
 drwxr-xr-x  Updated-WAD-project/ # Microservices full-stack rebuild (Spring Boot + React)
 
 ~ ❯ kitten icat ~/Pictures/rice.png
@@ -36,14 +36,6 @@ drwxr-xr-x  Updated-WAD-project/ # Microservices full-stack rebuild (Spring Boot
   <tr>
     <td>
       <img src="assets/rice.png" alt="Fedora Hyprland Rice" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <code>~/projects</code> ❯
-      <a href="[https://github.com/Amaan1234567/mydotfiles](https://github.com/Amaan1234567/mydotfiles)"><b>mydotfiles</b></a> ·
-      <a href="[https://github.com/Amaan1234567](https://github.com/Amaan1234567)"><b>rust-file-indexer</b></a> ·
-      <a href="[https://github.com/Amaan1234567](https://github.com/Amaan1234567)"><b>Updated-WAD-project</b></a>
     </td>
   </tr>
 </table>
