@@ -18,10 +18,10 @@ ccccc;0MNc.ccc.xMMd;ccccccccccccccccc;   DevOps: Linux, Docker, Kubernetes, Git,
 cccccc;dNMWXXXWM0:;cccccccccccccc:,      ML/Data: PyTorch, scikit-learn, Pandas, NumPy
 cccccccc;.:odl:.;cccccccccccccc:,.       
 :cccccccccccccccccccccccccccc:'.         # <!-- STATS:START -->
-.:cccccccccccccccccccccc:;,..            Contributions (12m): 0
-  '::cccccccccccccc::;,.                 Public Repos: 0
-                                         Top Languages: Python, Rust, C++, Java, Lua
-                                         Updated: pending first workflow run
+.:cccccccccccccccccccccc:;,..            Contributions (12m): 622
+  '::cccccccccccccc::;,.                 Public Repos: 13
+                                         Top Languages: Jupyter Notebook, C++, Python, Java, Shell
+                                         Updated: 2026-12-31 18:11 UTC
                                          # <!-- STATS:END -->
 
 ~ ❯ ls -la ~/projects/
