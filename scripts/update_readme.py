@@ -19,7 +19,7 @@ query($login: String!) {
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
       nodes {
-        languages(first: 5, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
             node {
