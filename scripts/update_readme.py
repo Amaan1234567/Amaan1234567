@@ -19,7 +19,7 @@ query($login: String!) {
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
       nodes {
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        languages(first: 5, orderBy: {field: SIZE, direction: DESC}) {
           edges {
             size
             node {
@@ -36,7 +36,7 @@ query($login: String!) {
 
 def fetch_stats():
     req = urllib.request.Request(
-        "https://api.github.com/graphql",
+        "[https://api.github.com/graphql](https://api.github.com/graphql)",
         data=json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {TOKEN}",
@@ -57,29 +57,27 @@ def fetch_stats():
             lang_bytes[edge["node"]["name"]] += edge["size"]
 
     top_langs = [lang for lang, _ in lang_bytes.most_common(5)]
-    return commits, repo_count, top_langs
+    return commits, repo_count, ", ".join(top_langs)
 
 
 def main():
     commits, repo_count, top_langs = fetch_stats()
-    langs_formatted = json.dumps(top_langs)
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     replacement = (
-        "# <!-- STATS:START -->\n"
-        "[github_stats]\n"
-        f"contributions_12m = {commits}\n"
-        f"public_repos      = {repo_count}\n"
-        f"top_languages     = {langs_formatted}\n"
-        f'updated_at        = "{timestamp}"\n'
-        "# <!-- STATS:END -->"
+        f":cccccccccccccccccccccccccccc:'.         # <!-- STATS:START -->\n"
+        f".:cccccccccccccccccccccc:;,..            Contributions (12m): {commits}\n"
+        f"  '::cccccccccccccc::;,.                 Public Repos: {repo_count}\n"
+        f"                                         Top Languages: {top_langs}\n"
+        f"                                         Updated: {timestamp}\n"
+        f"                                         # <!-- STATS:END -->"
     )
 
     with open("README.md", "r", encoding="utf-8") as f:
         content = f.read()
 
     updated = re.sub(
-        r"# <!-- STATS:START -->.*?# <!-- STATS:END -->",
+        r":cccccccccccccccccccccccccccc:'\..*?# <!-- STATS:END -->",
         replacement,
         content,
         flags=re.DOTALL,
