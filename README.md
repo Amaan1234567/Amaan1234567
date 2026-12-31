@@ -30,8 +30,8 @@ tooling  = ["Git", "CMake", "Insomnia"]
 
 # <!-- STATS:START -->
 [github_stats]
-commits_this_year = 0
-public_repos      = 0
-top_languages     = ["Python", "Rust", "C++", "Java", "Lua"]
-updated_at        = "pending first workflow run"
+contributions_12m = 615
+public_repos      = 13
+top_languages     = ["Jupyter Notebook", "C++", "Python", "Java", "Shell"]
+updated_at        = "2026-12-31 17:55 UTC"
 # <!-- STATS:END -->
