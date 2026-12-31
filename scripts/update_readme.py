@@ -36,14 +36,14 @@ query($login: String!) {
 
 def fetch_stats():
     req = urllib.request.Request(
-        "[https://api.github.com/graphql](https://api.github.com/graphql)",
-        data=json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {TOKEN}",
-            "Content-Type": "application/json",
-            "User-Agent": "readme-stats-updater",
-        },
-    )
+    "https://api.github.com/graphql",
+    data=json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode("utf-8"),
+    headers={
+        "Authorization": f"Bearer {TOKEN}",
+        "Content-Type": "application/json",
+        "User-Agent": "readme-stats-updater",
+    },
+)
     with urllib.request.urlopen(req) as resp:
         payload = json.loads(resp.read().decode("utf-8"))
 
