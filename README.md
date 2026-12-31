@@ -23,16 +23,27 @@ cccccccc;.:odl:.;cccccccccccccc:,.
                                          Top Languages: Python, Rust, C++, Java, Lua
                                          Updated: pending first workflow run
                                          # <!-- STATS:END -->
+
+~ ❯ ls -la ~/projects/
+drwxr-xr-x  mydotfiles/          # Fedora + Hyprland rice (Lua + fabric-bar Wayland shell)
+drwxr-xr-x  rust-file-indexer/   # Multi-threaded filesystem indexer & fuzzy search (Rust)
+drwxr-xr-x  Updated-WAD-project/ # Microservices full-stack rebuild (Spring Boot + React)
+
+~ ❯ kitten icat ~/Pictures/rice.png
 ```
 
-### Projects
-
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| **[mydotfiles](https://github.com/Amaan1234567/mydotfiles)** | Complete Fedora + Hyprland rice with modular Lua configuration and custom `fabric-bar` Wayland shell | Lua, Python, GTK3, Wayland |
-| **[rust-file-indexer](https://github.com/Amaan1234567)** | Multi-threaded filesystem indexer and fuzzy search engine using memory-mapped I/O | Rust |
-| **[Updated-WAD-project](https://github.com/Amaan1234567)** | Full-stack e-commerce platform rebuilt with microservices architecture | Java, Spring Boot, React, PostgreSQL |
-
-### Desktop Setup
-
-![Fedora Hyprland Rice](assets/rice.png)
+<table>
+  <tr>
+    <td>
+      <img src="assets/rice.png" alt="Fedora Hyprland Rice" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>~/projects</code> ❯
+      <a href="[https://github.com/Amaan1234567/mydotfiles](https://github.com/Amaan1234567/mydotfiles)"><b>mydotfiles</b></a> ·
+      <a href="[https://github.com/Amaan1234567](https://github.com/Amaan1234567)"><b>rust-file-indexer</b></a> ·
+      <a href="[https://github.com/Amaan1234567](https://github.com/Amaan1234567)"><b>Updated-WAD-project</b></a>
+    </td>
+  </tr>
+</table>
